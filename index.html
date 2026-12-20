@@ -2,8 +2,8 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101114"><title>Manga Studio — Story to panels</title>
 <style>
 :root{--bg:#101114;--panel:#181a1f;--panel2:#202229;--line:#30333c;--muted:#9297a5;--text:#f4f4f5;--blue:#8c7cff;--cyan:#79d8d0;--green:#9de1b4;--red:#ff8f8f}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--text);padding:9px 13px}button:hover{border-color:#77718e}button.primary{background:var(--blue);border-color:var(--blue);color:#11101a;font-weight:700}button.ghost{background:transparent}.app{min-height:100vh}.top{height:66px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 24px;position:sticky;top:0;background:#101114ed;backdrop-filter:blur(14px);z-index:5}.brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.4px}.mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#9b8cff,#55cfc3);display:grid;place-items:center;color:#14131b;font-weight:900}.topright{display:flex;gap:10px;align-items:center}.status{font-size:11px;color:var(--green);border:1px solid #355242;background:#17251d;padding:5px 9px;border-radius:20px}.shell{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:calc(100vh - 66px)}aside{border-right:1px solid var(--line);padding:22px 14px}.side-label{font-size:10px;color:#727784;letter-spacing:1.5px;font-weight:800;margin:8px 10px 12px}.nav{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:none;border-color:transparent;color:#aeb2bd;margin:3px 0;padding:10px}.nav.active{background:#292638;border-color:#3d385b;color:#fff}.nav .num{margin-left:auto;color:#85899a;font-size:11px}.project{margin-top:28px;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.project strong{display:block;font-size:12px}.project small{color:var(--muted)}main{max-width:1400px;width:100%;margin:auto;padding:30px clamp(18px,3vw,44px) 70px}.eyebrow{color:var(--cyan);font-size:10px;letter-spacing:1.8px;font-weight:800}.heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:24px}.heading h1{font-size:30px;letter-spacing:-1.2px;margin:5px 0}.sub{color:var(--muted);margin:0}.actions{display:flex;gap:8px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}.span8{grid-column:span 8}.span4{grid-column:span 4}.span12{grid-column:span 12}.card h3{font-size:14px;margin:0 0 4px}.muted{color:var(--muted)}.small{font-size:12px}.drop{margin-top:15px;border:1px dashed #494c59;border-radius:12px;padding:22px;text-align:center;background:#14151a}.drop strong{display:block;margin:5px}.drop input{display:none}.drop .symbol{font-size:24px;color:var(--cyan)}textarea,input[type=text],input[type=password],input[type=number],select{width:100%;background:#111217;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px 11px;outline:none}textarea:focus,input:focus,select:focus{border-color:var(--blue)}textarea{min-height:190px;resize:vertical}.field{display:grid;gap:6px;margin-top:12px}.field label{font-size:11px;color:#b7bac4;font-weight:700}.row{display:flex;gap:9px;align-items:center}.row>*{min-width:0}.between{display:flex;justify-content:space-between;align-items:center;gap:10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:15px}.stat{background:#121318;border:1px solid var(--line);padding:11px;border-radius:10px}.stat b{display:block;font-size:21px}.stat span{font-size:10px;color:var(--muted)}.list{display:grid;gap:9px;margin-top:14px}.item{display:flex;align-items:center;gap:11px;background:#14151a;border:1px solid var(--line);border-radius:10px;padding:10px}.avatar{width:39px;height:39px;border-radius:9px;background:#302c47;display:grid;place-items:center;color:#d8d1ff;font-weight:800;overflow:hidden;flex:none}.avatar img{width:100%;height:100%;object-fit:cover}.itembody{min-width:0;flex:1}.itembody b{display:block;font-size:12px}.itembody small{display:block;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tag{font-size:10px;border:1px solid var(--line);padding:3px 7px;border-radius:20px;color:#b9bdc8}.tag.ok{color:var(--green);border-color:#36533f}.pagegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:15px}.page{border:1px solid var(--line);background:#14151a;border-radius:11px;overflow:hidden}.pagehead{display:flex;justify-content:space-between;padding:9px 10px;font-size:11px}.panels{padding:8px;display:grid;gap:5px;grid-template-columns:1fr 1fr;min-height:180px;background:#0f1013}.panel{border:1px solid #474957;background:linear-gradient(145deg,#292b34,#17181e);min-height:76px;border-radius:4px;padding:6px;color:#c5c8d2;font-size:9px;display:flex;align-items:flex-end}.panel.wide{grid-column:span 2;min-height:58px}.pagefoot{padding:9px 10px;color:var(--muted);font-size:10px;border-top:1px solid var(--line)}.hidden{display:none!important}.section{display:none}.section.active{display:block}.notice{padding:11px 13px;border:1px solid #4b4531;background:#242116;color:#d8c99b;border-radius:10px;font-size:12px;margin-top:13px}.empty{padding:25px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px;margin-top:12px}.refgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px;margin-top:14px}.refcard{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#131419}.refimg{height:155px;background:#22242b;display:grid;place-items:center;color:#777d8d;font-size:28px;overflow:hidden}.refimg img{width:100%;height:100%;object-fit:cover}.refmeta{padding:10px}.refmeta b{font-size:12px}.refmeta small{display:block;color:var(--muted);font-size:10px}.footer-note{color:#777d8d;font-size:11px;margin-top:18px}.toast{position:fixed;bottom:20px;right:20px;background:#e8e6ff;color:#171522;padding:11px 15px;border-radius:9px;box-shadow:0 8px 35px #0008;z-index:10;font-weight:650}.progress{height:5px;background:#30323b;border-radius:5px;overflow:hidden;margin-top:10px}.progress i{display:block;height:100%;width:0;background:var(--cyan)}@media(max-width:850px){.shell{grid-template-columns:1fr}aside{display:flex;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:8px 12px;gap:4px}.side-label,.project{display:none}.nav{white-space:nowrap;width:auto;font-size:12px}.nav .num{display:none}.span8,.span4{grid-column:span 12}.heading{align-items:flex-start;flex-direction:column}.top{padding:0 14px}.topright .status{display:none}}@media(max-width:500px){main{padding:22px 13px 50px}.heading h1{font-size:25px}.stats{grid-template-columns:repeat(3,1fr)}.stat b{font-size:17px}.topright button{padding:7px 9px;font-size:11px}}
-</style></head><body><div class="app">
-<header class="top"><div class="brand"><div class="mark">M</div><div>MANGA STUDIO <span style="font-size:10px;color:#858997;font-weight:500">/ WORKSPACE</span></div></div><div class="topright"><span class="status">● LOCAL PROJECT</span><button class="ghost" id="exportProject">Export project</button></div></header>
+</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script></head><body><div class="app">
+<header class="top"><div class="brand"><div class="mark">M</div><div>MANGA STUDIO <span style="font-size:10px;color:#858997;font-weight:500">/ WORKSPACE</span></div></div><div class="topright"><span class="status">● WORKSPACE</span><button class="ghost" id="exportProject">Export project</button><div id="cloudAuth" style="display:flex;gap:7px;align-items:center;margin-left:8px"><input id="cloudEmail" type="email" placeholder="Email for cloud sync" style="width:190px;padding:7px 9px;font-size:12px"><button id="cloudSignIn" class="primary" style="padding:7px 10px;font-size:12px">Enable cloud sync</button><span id="cloudState" class="tag">Local only</span></div></div></header>
 <div class="shell"><aside><div class="side-label">WORKSPACE</div><button class="nav active" data-tab="story">◈ <span>Story & script</span></button><button class="nav" data-tab="characters">♙ <span>Characters</span><span class="num" id="charNav">0</span></button><button class="nav" data-tab="storyboard">▦ <span>Storyboard</span><span class="num" id="pageNav">0</span></button><button class="nav" data-tab="generate">✳ <span>Generation queue</span></button><button class="nav" data-tab="settings">⚙ <span>Settings</span></button><div class="project"><strong id="projectNameSide">Untitled chapter</strong><small>Draft · saved in this browser</small></div></aside>
 <main>
 <section class="section active" id="story"><div class="heading"><div><div class="eyebrow">01 / STORY INTAKE</div><h1>Start with your story.</h1><p class="sub">Paste a script or import a text file. We'll turn it into a production plan.</p></div><div class="actions"><button id="sampleBtn">Load sample</button><button class="primary" id="parseBtn">Analyse story ↗</button></div></div><div class="grid"><div class="card span8"><div class="between"><div><h3>Chapter script</h3><div class="muted small">Plain text works best. Keep scene changes and dialogue on separate lines.</div></div><label class="tag" style="cursor:pointer">Import .txt<input id="scriptFile" type="file" accept=".txt,.md" style="display:none"></label></div><div class="field"><label>CHAPTER TITLE</label><input id="chapterTitle" type="text" value="The First Omen" placeholder="Enter chapter title"></div><div class="field"><label>YOUR SCRIPT</label><textarea id="script" placeholder="Paste your story here..."></textarea></div><div class="between" style="margin-top:10px"><span class="muted small" id="wordCount">0 words</span><span class="muted small">Your script stays in this browser until exported.</span></div></div><div class="card span4"><h3>Production settings</h3><p class="muted small">These guide the storyboard breakdown.</p><div class="field"><label>VISUAL STYLE</label><select id="style"><option>Full-colour cinematic manhwa</option><option>Anime manga, clean line art</option><option>Dark fantasy webtoon</option><option>Realistic graphic novel</option><option>Black and white manga</option></select></div><div class="field"><label>PAGE COUNT TARGET</label><input id="pageCount" type="number" min="1" max="60" value="24"></div><div class="field"><label>PANELS PER PAGE</label><select id="panelCount"><option value="3">3 panels — cinematic</option><option value="4" selected>4 panels — balanced</option><option value="5">5 panels — dense</option><option value="6">6 panels — fast paced</option></select></div><div class="field"><label>PAGE FORMAT</label><select id="format"><option>Vertical webtoon</option><option>Portrait comic page</option><option>Square page</option></select></div><div class="notice">This first build creates a structured storyboard and prompt pack. Actual image generation needs a connected image model endpoint.</div></div><div class="card span12"><div class="between"><div><h3>Story analysis</h3><p class="muted small">Characters and scenes detected from your script.</p></div><span class="tag" id="analysisState">Waiting for script</span></div><div class="stats"><div class="stat"><b id="statWords">0</b><span>WORDS</span></div><div class="stat"><b id="statChars">0</b><span>CHARACTERS</span></div><div class="stat"><b id="statScenes">0</b><span>SCENE BEATS</span></div></div><div class="list" id="analysisList"><div class="empty">Paste a script and select Analyse story.</div></div></div></div></section>
@@ -41,4 +41,78 @@ function exportProject(){save();download("manga-studio-project.json",state)}$("e
 $("saveSettings").onclick=()=>{state.artDirection=$("artDirection").value;state.projectName=$("projectName").value;save();toast("Project settings saved.")};
 $("clearProject").onclick=()=>{if(confirm("Clear all locally saved Manga Studio project data? Export first if you need a backup.")){localStorage.removeItem("mangaStudioProject");location.reload()}};
 restore();$("wordCount").textContent=words(state.script)+" words";
+</script>
+<script>
+(() => {
+ const SUPABASE_URL = "https://vyqvzuzjyvedxczcnvvq.supabase.co";
+ const SUPABASE_KEY = "sb_publishable_XThQyCnsowAmhjZJPCiZvA_7zNddvC7";
+ const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+ let user = null, saveTimer = null, syncing = false;
+ const cloudState = document.getElementById("cloudState");
+ const setCloud = (s) => { cloudState.textContent=s; };
+ async function loadCloud() {
+   if (!user) return;
+   setCloud("Loading cloud…");
+   const {data:projects,error} = await client.from("manga_projects").select("*").order("updated_at",{ascending:false}).limit(1);
+   if (error) { setCloud("Cloud error"); console.error(error); return; }
+   if (!projects || !projects.length) { setCloud("Cloud ready"); state.cloudProjectId = crypto.randomUUID(); queueCloudSave(); return; }
+   const p=projects[0]; state.cloudProjectId=p.id; state.title=p.title; state.script=p.script_text; state.style=p.art_style; state.pageCount=p.page_target; state.panelCount=p.panels_per_page;
+   $("chapterTitle").value=state.title; $("script").value=state.script; $("style").value=state.style; $("pageCount").value=state.pageCount; $("panelCount").value=state.panelCount;
+   const [chars,pages] = await Promise.all([
+     client.from("manga_characters").select("*").eq("project_id",p.id).order("created_at"),
+     client.from("manga_pages").select("*").eq("project_id",p.id).order("page_number")
+   ]);
+   if (!chars.error) state.characters=chars.data.map(c=>({id:c.id,name:c.name,role:c.role,description:c.visual_description,outfit:c.outfit_description,reference:""}));
+   if (!pages.error) {
+     state.pages=[];
+     for (const pg of pages.data) {
+       const {data:panels}=await client.from("manga_panels").select("*").eq("page_id",pg.id).order("panel_number");
+       state.pages.push({id:pg.id,number:pg.page_number,summary:pg.synopsis,panels:(panels||[]).map(x=>({id:x.id,description:x.scene_description,camera:x.camera_angle,size:x.composition,dialogue:x.dialogue,prompt:""}))});
+     }
+   }
+   renderAll(); $("wordCount").textContent=words(state.script)+" words"; setCloud("Synced");
+ }
+ async function persistCloud() {
+   if (!user || syncing) return; syncing=true; setCloud("Saving…");
+   try {
+     const pid=state.cloudProjectId || crypto.randomUUID(); state.cloudProjectId=pid;
+     const project={id:pid,owner_id:user.id,title:state.title||"Untitled chapter",script_text:state.script||"",art_style:state.style||"Full-colour cinematic manhwa",page_target:state.pageCount||24,panels_per_page:state.panelCount||4,status:"draft"};
+     const pr=await client.from("manga_projects").upsert(project,{onConflict:"id"}); if(pr.error) throw pr.error;
+     let r=await client.from("manga_panels").delete().eq("project_id",pid); if(r.error) throw r.error;
+     r=await client.from("manga_pages").delete().eq("project_id",pid); if(r.error) throw r.error;
+     r=await client.from("manga_characters").delete().eq("project_id",pid); if(r.error) throw r.error;
+     if(state.characters.length) {
+       const rows=state.characters.map(c=>({id:c.id,project_id:pid,owner_id:user.id,name:c.name,role:c.role||"",visual_description:c.description||"",outfit_description:c.outfit||""}));
+       r=await client.from("manga_characters").insert(rows); if(r.error) throw r.error;
+     }
+     for(const pg of state.pages) {
+       const pageId=crypto.randomUUID();
+       r=await client.from("manga_pages").insert({id:pageId,project_id:pid,owner_id:user.id,page_number:pg.number,synopsis:pg.summary||"",status:"planned"});
+       if(r.error) throw r.error;
+       if(pg.panels.length) {
+         const rows=pg.panels.map((x,i)=>({id:crypto.randomUUID(),page_id:pageId,project_id:pid,owner_id:user.id,panel_number:i+1,scene_description:x.description||"",camera_angle:x.camera||"",composition:x.size||"standard",dialogue:x.dialogue||"",status:"planned"}));
+         r=await client.from("manga_panels").insert(rows); if(r.error) throw r.error;
+       }
+     }
+     setCloud("Synced");
+   } catch(e) { console.error(e); setCloud("Sync failed"); }
+   finally { syncing=false; }
+ }
+ function queueCloudSave(){ if(!user) return; clearTimeout(saveTimer); saveTimer=setTimeout(persistCloud,1200); }
+ const localSave=save;
+ save=function(){localSave();queueCloudSave();};
+ document.getElementById("cloudSignIn").onclick=async()=>{
+   const email=document.getElementById("cloudEmail").value.trim();
+   if(!email){setCloud("Enter email");return;}
+   setCloud("Sending link…");
+   const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin}});
+   if(error){setCloud("Sign-in error");alert(error.message);} else {setCloud("Check your email");alert("A secure sign-in link has been sent. Open it on this device to enable cloud sync.");}
+ };
+ client.auth.onAuthStateChange(async(_event,session)=>{
+   user=session?.user||null;
+   if(user){document.getElementById("cloudEmail").classList.add("hidden");document.getElementById("cloudSignIn").classList.add("hidden");setCloud("Signed in");await loadCloud();}
+   else {document.getElementById("cloudEmail").classList.remove("hidden");document.getElementById("cloudSignIn").classList.remove("hidden");setCloud("Local only");}
+ });
+ client.auth.getSession().then(({data})=>{if(data.session){user=data.session.user;loadCloud();}});
+})();
 </script></body></html>
